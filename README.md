@@ -8,7 +8,7 @@
   <img src="icon.png" alt="GIML Icon" width="200">
 
   <p>
-    <img src="https://img.shields.io/badge/version-3.2.1-blue.svg" alt="Version">
+    <a href="https://github.com/CHN-HelloWorld/GIML/releases/latest"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FCHN-HelloWorld%2FGIML%2Freleases%2Flatest&amp;query=%24.tag_name&amp;label=version&amp;color=blue&amp;cacheSeconds=300" alt="最新发行版"></a>
     <img src="https://img.shields.io/badge/platform-Windows-lightgrey.svg" alt="Platform">
     <img src="https://img.shields.io/badge/license-Proprietary-red.svg" alt="License">
     <a href="https://github.com/CHN-HelloWorld/GIML/releases/latest"><img src="https://img.shields.io/github/downloads/CHN-HelloWorld/GIML/total" alt="Downloads"></a>
@@ -307,10 +307,12 @@ GIML.exe --auto-launch
 | 项目 | 信息 |
 |---|---|
 | 名称 | GIML (Generic Interoperability Mod Launcher) |
-| 版本 | 3.2.1 |
+| 版本 | [![最新发行版](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FCHN-HelloWorld%2FGIML%2Freleases%2Flatest&query=%24.tag_name&label=version&color=blue&cacheSeconds=300)](https://github.com/CHN-HelloWorld/GIML/releases/latest) |
 | 作者 | Aether |
 | 许可证 | 专有软件许可证 (Proprietary License) |
-| 更新时间 | 2026 年 11 月 04 日 |
+| 更新时间（UTC） | [![最新发行版发布时间](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FCHN-HelloWorld%2FGIML%2Freleases%2Flatest&query=%24.published_at&label=updated&color=brightgreen&cacheSeconds=300)](https://github.com/CHN-HelloWorld/GIML/releases/latest) |
+
+<!-- 版本与更新时间均取自 GitHub /releases/latest 的 tag_name / published_at；发布最新正式版后自动刷新，受徽章与 GitHub 图片缓存影响可能稍有延迟。 -->
 
 ## 🤝 反馈与支持
 

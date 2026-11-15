@@ -8,7 +8,7 @@
   <img src="icon.png" alt="GIML Icon" width="200">
 
   <p>
-    <img src="https://img.shields.io/badge/version-3.2.1-blue.svg" alt="Version">
+    <a href="https://github.com/CHN-HelloWorld/GIML/releases/latest"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FCHN-HelloWorld%2FGIML%2Freleases%2Flatest&amp;query=%24.tag_name&amp;label=version&amp;color=blue&amp;cacheSeconds=300" alt="Latest release"></a>
     <img src="https://img.shields.io/badge/platform-Windows-lightgrey.svg" alt="Platform">
     <img src="https://img.shields.io/badge/license-Proprietary-red.svg" alt="License">
     <a href="https://github.com/CHN-HelloWorld/GIML/releases/latest"><img src="https://img.shields.io/github/downloads/CHN-HelloWorld/GIML/total" alt="Downloads"></a>
@@ -300,10 +300,12 @@ If frame-rate adjustment is enabled, the program automatically restores the nati
 | Item | Info |
 |---|---|
 | Name | GIML (Generic Interoperability Mod Launcher) |
-| Version | 3.2.1 |
+| Version | [![Latest release](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FCHN-HelloWorld%2FGIML%2Freleases%2Flatest&query=%24.tag_name&label=version&color=blue&cacheSeconds=300)](https://github.com/CHN-HelloWorld/GIML/releases/latest) |
 | Author | Aether |
 | License | Proprietary License |
-| Last updated | November 04, 2026 |
+| Last updated (UTC) | [![Latest release publication time](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FCHN-HelloWorld%2FGIML%2Freleases%2Flatest&query=%24.published_at&label=updated&color=brightgreen&cacheSeconds=300)](https://github.com/CHN-HelloWorld/GIML/releases/latest) |
+
+<!-- Both badges read tag_name / published_at from GitHub /releases/latest. Publishing a new latest stable release updates them automatically, subject to badge and GitHub image caching. -->
 
 ## 🤝 Feedback & Support
 
