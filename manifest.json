@@ -1,0 +1,396 @@
+{
+  "key_id": "official-f056d0b67f15c40e",
+  "payload": {
+    "aux": {
+      "b": "wK4+xW6uWnmFvTqhenpssYl+MlBd3WdyecXOPju3NnRzB0yy3lJ4MLhR",
+      "k": "d-8405bc8d815430fc",
+      "n": "rl+igj7+Ib2zEkhW",
+      "r": 4,
+      "v": 1
+    },
+    "files": {
+      "announcements/announcements.json": {
+        "release": "announcements",
+        "sha256": "d5aa9ca1091e14b223d8a2f32227b668ca65c68a34e6325b57b1090ec3440601",
+        "size": 6322
+      },
+      "help/README.en.md": {
+        "release": "announcements",
+        "sha256": "72651c4ac2e6793fc439f84d2f5a8605c97c5223b0af115b7bce0bc450fc2814",
+        "size": 16076
+      },
+      "help/README.md": {
+        "release": "announcements",
+        "sha256": "e3463005e27f6bde22de7d05478f1a5e61c6d68369c6b9ebcf836d9fbd2760f2",
+        "size": 14157
+      },
+      "sponsors/avatars/sponsor_01.jpg": {
+        "release": "sponsors",
+        "sha256": "0a72682a41453b1ee003ce1ae6bc18d71865304d98bf5dd4b3dab23386a0676d",
+        "size": 116440
+      },
+      "sponsors/avatars/sponsor_02.jpg": {
+        "release": "sponsors",
+        "sha256": "3b0b9bd84e6470ef82b16674a9dd911e09f5974d96fc231b8d5c7aab8e312a8a",
+        "size": 126640
+      },
+      "sponsors/avatars/sponsor_03.jpg": {
+        "release": "sponsors",
+        "sha256": "5feb2273ad57e219e67e3e5a3be25d0c1530ec1ed7136d5e782105db9b9abc5b",
+        "size": 65403
+      },
+      "sponsors/avatars/sponsor_04.jpg": {
+        "release": "sponsors",
+        "sha256": "464beeb22a3497cb74b08d51855c6b6e193c6ece0e07fcaeeebf86f9f396a076",
+        "size": 49377
+      },
+      "sponsors/avatars/sponsor_05.jpg": {
+        "release": "sponsors",
+        "sha256": "3d70d3fc420a161724fd7e30b6509a1c31ae75da1403f191d0aae6ba701066f3",
+        "size": 152746
+      },
+      "sponsors/avatars/sponsor_06.jpg": {
+        "release": "sponsors",
+        "sha256": "e0a6f75381f2f9535f6297a5e291d11a7c60e1e64f2c2e1790d6affe23a2c487",
+        "size": 42638
+      },
+      "sponsors/avatars/sponsor_07.jpg": {
+        "release": "sponsors",
+        "sha256": "eec6349d3d59a2ac200c2ed1b3c51c8c6e538f6610b2b942999b8700dd5dd7e3",
+        "size": 68825
+      },
+      "sponsors/avatars/sponsor_08.jpg": {
+        "release": "sponsors",
+        "sha256": "b63f945dddb34b0bab2d5743203fce483388db97ffaa76f9f0c2d081df6854ea",
+        "size": 131224
+      },
+      "sponsors/avatars/sponsor_09.jpg": {
+        "release": "sponsors",
+        "sha256": "bd91c137d2c770b7c9f0a587ae8a038b250bb0188955ec5e819fcbb4cdebc470",
+        "size": 148992
+      },
+      "sponsors/avatars/sponsor_10.jpg": {
+        "release": "sponsors",
+        "sha256": "cdd1d8b8f47dc18b9f3aa0b84949573141f3dca81e3c7c13b8660dd1854fbd77",
+        "size": 15945
+      },
+      "sponsors/avatars/sponsor_11.jpg": {
+        "release": "sponsors",
+        "sha256": "2401be2e2385e772a21b72ee4f2c195d1598620d7aff1914a38516196dfab6da",
+        "size": 48496
+      },
+      "sponsors/avatars/sponsor_12.jpg": {
+        "release": "sponsors",
+        "sha256": "3ef76b622e659d275466bb6da5570a302af0c541f783f84135a7e3e6cfbd3f34",
+        "size": 40394
+      },
+      "sponsors/avatars/sponsor_13.jpg": {
+        "release": "sponsors",
+        "sha256": "52c3a6d33013d40e937802c792845ca7e987e7d3a82d449c4d9170c981332c4a",
+        "size": 33224
+      },
+      "sponsors/avatars/sponsor_14.jpg": {
+        "release": "sponsors",
+        "sha256": "ec9d2bd356a562d639465831ef35105cae90d303b1f511ec1e88e356c73ad51a",
+        "size": 52559
+      },
+      "sponsors/avatars/sponsor_15.jpg": {
+        "release": "sponsors",
+        "sha256": "4f202dbcd5ee0b99330ee886ec278cd0732d159e9431830b102a28c25bd6d4ce",
+        "size": 67855
+      },
+      "sponsors/avatars/sponsor_16.jpg": {
+        "release": "sponsors",
+        "sha256": "41fc7ecf942850590d14c6f84a02002c0a1b01b41b9fc74eff786ac5ec622423",
+        "size": 197843
+      },
+      "sponsors/avatars/sponsor_17.jpg": {
+        "release": "sponsors",
+        "sha256": "091bd8330cbb9afda1aa1aa77debbe20169f260952394eae27700412c5c24647",
+        "size": 72986
+      },
+      "sponsors/avatars/sponsor_18.jpg": {
+        "release": "sponsors",
+        "sha256": "23e84474acbcc8ad6c55d2ad9384377d37f06e21534470cef214c595f7693109",
+        "size": 46844
+      },
+      "sponsors/avatars/sponsor_19.jpg": {
+        "release": "sponsors",
+        "sha256": "b1c3a2e37c5c4e26c416a83236e097028f32a573fe5fc1b57c718a4ebd8c70f5",
+        "size": 59461
+      },
+      "sponsors/avatars/sponsor_20.jpg": {
+        "release": "sponsors",
+        "sha256": "4417c582706b17d7e49c79176cfa63d6e63243ca8631cb1f568b98d4a94a5b02",
+        "size": 71238
+      },
+      "sponsors/avatars/sponsor_21.jpg": {
+        "release": "sponsors",
+        "sha256": "d7cd1e40d2972c413ba2b7f2978ece0e35dd48a16be6143b0284d225bad36cba",
+        "size": 29059
+      },
+      "sponsors/avatars/sponsor_22.jpg": {
+        "release": "sponsors",
+        "sha256": "b87c0ab21e666268263032185aa897d73fafe258c4afcf38de58e373a3cfaff2",
+        "size": 91191
+      },
+      "sponsors/avatars/sponsor_23.jpg": {
+        "release": "sponsors",
+        "sha256": "4efaff6e5b3b528f17b1f0cd7b068b28582b95a1c4d7f512ca8ad247936c9689",
+        "size": 198022
+      },
+      "sponsors/avatars/sponsor_24.jpg": {
+        "release": "sponsors",
+        "sha256": "25f7c9c2fa4100d6dd8b9f8ccdb9adac4efbd7ab1f29ebe1a14e5fca0603f89a",
+        "size": 33036
+      },
+      "sponsors/avatars/sponsor_25.jpg": {
+        "release": "sponsors",
+        "sha256": "4c3aeb2b6013b5ba5b7e975b7b25a69652c47431ee08f1a6264b847ba7c31ec7",
+        "size": 107253
+      },
+      "sponsors/avatars/sponsor_26.jpg": {
+        "release": "sponsors",
+        "sha256": "7013aea7ff8f391abe93214f75be8ec8beccad83e09d948eb794bfbb9b18c27f",
+        "size": 195773
+      },
+      "sponsors/avatars/sponsor_27.png": {
+        "release": "sponsors",
+        "sha256": "6b2d3e120a11353a7710b7db518c2092b7e9c9c79fdbf43122d9323cc5ec5539",
+        "size": 192404
+      },
+      "sponsors/avatars/sponsor_28.jpg": {
+        "release": "sponsors",
+        "sha256": "852dcc29e262d904285af76078161db7d157da7bacd5f23110ad1fc9385498c3",
+        "size": 194302
+      },
+      "sponsors/avatars/sponsor_29.jpg": {
+        "release": "sponsors",
+        "sha256": "20f33bacb4fcb68ed6a06624161bfd61c342571f264f87680dab222c11828918",
+        "size": 198256
+      },
+      "sponsors/avatars/sponsor_30.jpg": {
+        "release": "sponsors",
+        "sha256": "676031246ed61948ebeb6b31d9f88869c5fc4ccf32709eddf01adf13fdc85578",
+        "size": 196716
+      },
+      "sponsors/avatars/sponsor_x01.jpg": {
+        "release": "sponsors",
+        "sha256": "eefd82a88990b438c84cc4a297dddd39e368fd53b3313abef8a960fcbd54db67",
+        "size": 192372
+      },
+      "sponsors/avatars/sponsor_x02.png": {
+        "release": "sponsors",
+        "sha256": "d49ce9f14cd1e8f97fe0826c498a74f9575268e0f32727769c189804de8a0930",
+        "size": 70193
+      },
+      "sponsors/avatars/sponsor_x03.jpg": {
+        "release": "sponsors",
+        "sha256": "11f3c4e40270ead9f263e3792a860fc61fda89d05708e1056807f0d45b52e734",
+        "size": 83038
+      },
+      "sponsors/avatars/sponsor_x04.jpg": {
+        "release": "sponsors",
+        "sha256": "839317757b77669a72aef98878038ff40ec00d7a63f00063e1a8265f966dcab0",
+        "size": 69958
+      },
+      "sponsors/avatars/sponsor_x05.jpg": {
+        "release": "sponsors",
+        "sha256": "09e2f50888639f35ce268b3eabd9ad7fa91897c1bac132bfe1ab0f5385aae5e1",
+        "size": 52582
+      },
+      "sponsors/avatars/sponsor_x06.jpg": {
+        "release": "sponsors",
+        "sha256": "339783e5a6b2721ddbaa85d77dff5f294bd5b59d1033884e6db208fdf8f7ae80",
+        "size": 1330
+      },
+      "sponsors/avatars/sponsor_x07.jpg": {
+        "release": "sponsors",
+        "sha256": "dcf2e0ca0af98f3a14996f96883315502173c7feedfd9fde5a90a4d301ee22a2",
+        "size": 63610
+      },
+      "sponsors/avatars/sponsor_x08.jpg": {
+        "release": "sponsors",
+        "sha256": "5e42e43a15ef8ed77e75199629928b6657ff6e70295bc5c9b7089defb5e4be58",
+        "size": 191705
+      },
+      "sponsors/sponsors.json": {
+        "release": "sponsors",
+        "sha256": "29a0b87860e03a135d6d3d0b6051d4331970883bd2381db026f8ab242a56ba49",
+        "size": 6612
+      },
+      "themes/Anastasya/bg.png": {
+        "release": "themes",
+        "sha256": "cb8dd331796036fb985439df9660cbed199d9e018ad2cc103863e975d6465e2d",
+        "size": 1831551
+      },
+      "themes/Anastasya/theme.json": {
+        "release": "themes",
+        "sha256": "7ac078740683d0004da6b615ffc5cb42efb02e0573c5dc2f3b560517fa5d9901",
+        "size": 310
+      },
+      "themes/Columbina/bg.webp": {
+        "release": "themes",
+        "sha256": "da467b7b4d815f024603d3a8e5bc4a42c9f660272fc6356cfe12a52c973628fa",
+        "size": 1759960
+      },
+      "themes/Columbina/theme.json": {
+        "release": "themes",
+        "sha256": "685c6e9ef1191899065696c0406d2e9f4057f0e6a58ccbf04279d1ce0168d3ca",
+        "size": 322
+      },
+      "themes/Elysia/signet.json": {
+        "release": "themes",
+        "sha256": "a24176076fdd603e0c9aa52744cc275ea54caa243d7154f502a666ad52dca50c",
+        "size": 59126
+      },
+      "themes/Elysia/theme.json": {
+        "release": "themes",
+        "sha256": "e283fefb0a1ac30de8497a290c37ce7150a599c6405c86fdd8d4b16d9288acf8",
+        "size": 345
+      },
+      "themes/Elysia/wallpaper-wide.webp": {
+        "release": "themes",
+        "sha256": "ee89d54ce05f787b873209c4dea799963fcca3ab34e4de3e994e2a8986a17743",
+        "size": 1025180
+      },
+      "themes/Escofier/bg.jpg": {
+        "release": "themes",
+        "sha256": "d7ff43b4f2616b8d1d5a673dbe1afe3231e9e269b356c9266e6a20ac673103f7",
+        "size": 1505986
+      },
+      "themes/Escofier/theme.json": {
+        "release": "themes",
+        "sha256": "8c46358db17abc5b78758ac3dc9574212d8db8bf0432b34fccee7691c9d42a21",
+        "size": 320
+      },
+      "themes/Furina/bg.jpg": {
+        "release": "themes",
+        "sha256": "3bb9fa8ad18d6a728ceedbb54ef8db00f74e4bd42d908b8388d5e37eac064912",
+        "size": 1149593
+      },
+      "themes/Furina/theme.json": {
+        "release": "themes",
+        "sha256": "d56444d4fe0b5d1e1e7c625a6decb9a5b76baf69604734290d0dcac35bea44c4",
+        "size": 321
+      },
+      "themes/Ineffa/bg.jpg": {
+        "release": "themes",
+        "sha256": "4fe96c6fce60f0cb0752439e99f5b3c7d5001560c3c2ca2e1f82175632e51477",
+        "size": 1068880
+      },
+      "themes/Ineffa/theme.json": {
+        "release": "themes",
+        "sha256": "5531b4ad757e611eb11060df62121a3e05aa5e1e70d9c52221648ab01e4a2c77",
+        "size": 305
+      },
+      "themes/Lauma/bg.jpg": {
+        "release": "themes",
+        "sha256": "40ffdd0e1b9ab25d315fe2793de88ad04709f828147c63c1f0f3da96b87a44a1",
+        "size": 1153684
+      },
+      "themes/Lauma/theme.json": {
+        "release": "themes",
+        "sha256": "5fde07f5c86a9e22a66aee4dc76f2638d1d143f4693f592a90ebbf969621bdc8",
+        "size": 305
+      },
+      "themes/Linnea/bg.webp": {
+        "release": "themes",
+        "sha256": "26404ba9db4beb96db488dbd608b0a044e415baf7988f6fb3e90c9f61844e1cb",
+        "size": 1588260
+      },
+      "themes/Linnea/theme.json": {
+        "release": "themes",
+        "sha256": "b323e54eb7a9b1ce18c72f49ef35b3f1f5625ef2b91de41d57debef0b02ae5d4",
+        "size": 320
+      },
+      "themes/Mavuika/bg.jpg": {
+        "release": "themes",
+        "sha256": "1681ce00f1be84c95140c4094a7bda51d4b49e5dee90f47f33e58b96b912c277",
+        "size": 844310
+      },
+      "themes/Mavuika/theme.json": {
+        "release": "themes",
+        "sha256": "6924a2c0b60e3bc82af3e98bed6de7c5fafb52fbce1d7443f7e5944b528406af",
+        "size": 305
+      },
+      "themes/Nicole/bg.webp": {
+        "release": "themes",
+        "sha256": "eae97dee69c9f8c461737d0de70dff0f88ba4c3cf5cc6bdb772af7a9238617a4",
+        "size": 1651314
+      },
+      "themes/Nicole/theme.json": {
+        "release": "themes",
+        "sha256": "17b810b03c7e01b014bb139d904b9bcb1f385dcfafc0bcc95ad5414ed33febf5",
+        "size": 303
+      },
+      "themes/Odette/bg.jpg": {
+        "release": "themes",
+        "sha256": "f6a30fe7ae98a0e97c1362aafb00ec8c54f55162e6e1acc1a91bc4b7e7e18e62",
+        "size": 1234605
+      },
+      "themes/Odette/theme.json": {
+        "release": "themes",
+        "sha256": "a62938867a803cc02b369db3f99acb304c32407e637e4c4a6148e8f54a5c83f9",
+        "size": 305
+      },
+      "themes/Sandrone/bg.jpg": {
+        "release": "themes",
+        "sha256": "b9e45db3216135c6cc3c262f6c50a93784ed75e66da35a01b55dd9c11ab1f5f5",
+        "size": 1250011
+      },
+      "themes/Sandrone/theme.json": {
+        "release": "themes",
+        "sha256": "6805bb5284eccefac54de946292e43a647e9e7ee2cf3e4666ebc0a9e0ee9ea0d",
+        "size": 304
+      },
+      "themes/Skirk/bg.jpg": {
+        "release": "themes",
+        "sha256": "69a1d78b9f7f382f84e5791590d17f03d906c3445c898c82fad923a8fdf198bb",
+        "size": 1285195
+      },
+      "themes/Skirk/theme.json": {
+        "release": "themes",
+        "sha256": "9da68a2a7108c5ad93a31609ff3310371d91b6cf4da2c415b9caf57d45b2abd0",
+        "size": 320
+      },
+      "themes/Vodyanitsa/bg.png": {
+        "release": "themes",
+        "sha256": "ab7b653ef18b1953ef866151b166e4dc87842e3e6c95fd9d23137de4620b82a7",
+        "size": 1657158
+      },
+      "themes/Vodyanitsa/theme.json": {
+        "release": "themes",
+        "sha256": "fe26353986c0abe3bef97af40e43561266eb0acac73f08da393b16e710e2d436",
+        "size": 308
+      },
+      "themes/default/bg.jpg": {
+        "release": "themes",
+        "sha256": "67c8e2bd905d5a81bd7e2ff4a5d3bbeceb1cbb8b1df162e607603146e6d5b293",
+        "size": 1078369
+      },
+      "themes/default/theme.json": {
+        "release": "themes",
+        "sha256": "409c5276eee887df077a98eeb1533d0600a25a3d1db668493441f48220013673",
+        "size": 274
+      }
+    },
+    "releases": {
+      "announcements": {
+        "repository": "CHN-HelloWorld/GIML",
+        "tag": "resources-announcements"
+      },
+      "sponsors": {
+        "repository": "CHN-HelloWorld/GIML",
+        "tag": "resources-sponsors"
+      },
+      "themes": {
+        "repository": "CHN-HelloWorld/GIML",
+        "tag": "resources-themes"
+      }
+    },
+    "revision": 1797133531183,
+    "version": 2
+  },
+  "signature": "ufweqSRONckdbDbLYfxGa3veEb/HOsuHVITtT9WK50k9vSGi2Q4CbUjq8TnGZMYjuVifI05MWIq+0zGUSlOFBg=="
+}
