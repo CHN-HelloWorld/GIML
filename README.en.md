@@ -78,6 +78,8 @@
    | GIMI | The GIMI directory of XXMI | Core, Mods, ShaderCache, ShaderFixes folders, and d3dx.ini | d3dcompiler_47.dll, d3dx_user.ini |
    | 3DMigoto | The 3DMigoto program directory (compatible with d3dxSkinManage's work directory) | Mods, ShaderCache, ShaderFixes folders, 3DMigoto Loader.exe, d3dx.ini | d3dcompiler_46.dll, d3dx_user.ini |
 
+   If "Use GIMI's DLL" is selected, `d3d11.dll` is also required.
+
 3. **Set the game path** — select the target game
 
 4. **Advanced settings (optional)** — click the ⚙️ Settings button to configure the DLL version, error-prevention methods, frame rate, extensions, and more

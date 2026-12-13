@@ -78,6 +78,8 @@
    | GIMI | XXMI 的 GIMI 目录 | Core、Mods、ShaderCache、ShaderFixes 文件夹，d3dx.ini | d3dcompiler_47.dll、d3dx_user.ini |
    | 3DMigoto | 3DMigoto 程序目录（兼容 d3dxSkinManage 的 work 目录） | Mods、ShaderCache、ShaderFixes 文件夹，3DMigoto Loader.exe、d3dx.ini | d3dcompiler_46.dll、d3dx_user.ini |
 
+   若选择了“使用GIMI配套”选项，则 `d3d11.dll` 也视为必需内容。
+
 3. **配置游戏路径** — 选择目标游戏
 
 4. **高级设置（可选）** — 点击 ⚙️ 设置 按钮配置 DLL 版本、防报错方案、帧率、扩展功能等
