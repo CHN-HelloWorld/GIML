@@ -16,13 +16,13 @@
       },
       "help/README.en.md": {
         "release": "announcements",
-        "sha256": "72651c4ac2e6793fc439f84d2f5a8605c97c5223b0af115b7bce0bc450fc2814",
-        "size": 16076
+        "sha256": "292a7a2cf78ebe1234db054b8f2d5e1b42a39507616267383f8dc3f9b075b3cd",
+        "size": 19588
       },
       "help/README.md": {
         "release": "announcements",
-        "sha256": "e3463005e27f6bde22de7d05478f1a5e61c6d68369c6b9ebcf836d9fbd2760f2",
-        "size": 14157
+        "sha256": "17b3ce66664d1c419956ef62f042f2a7359b9801f59500ef92082dc540847f86",
+        "size": 17013
       },
       "sponsors/avatars/sponsor_01.jpg": {
         "release": "sponsors",
@@ -174,6 +174,11 @@
         "sha256": "676031246ed61948ebeb6b31d9f88869c5fc4ccf32709eddf01adf13fdc85578",
         "size": 196716
       },
+      "sponsors/avatars/sponsor_31.jpg": {
+        "release": "sponsors",
+        "sha256": "e0ff309846f1ae124ed0ac212583be7a47bd9e1c02c02d38efa9b50d75d200f4",
+        "size": 134075
+      },
       "sponsors/avatars/sponsor_x01.jpg": {
         "release": "sponsors",
         "sha256": "eefd82a88990b438c84cc4a297dddd39e368fd53b3313abef8a960fcbd54db67",
@@ -214,10 +219,20 @@
         "sha256": "5e42e43a15ef8ed77e75199629928b6657ff6e70295bc5c9b7089defb5e4be58",
         "size": 191705
       },
+      "sponsors/avatars/sponsor_x09.png": {
+        "release": "sponsors",
+        "sha256": "7b14e091fa246d5e94a5780fa7aafcbf3a68fd82ab08e7f7a2f9a6e19fdb62c0",
+        "size": 5173915
+      },
+      "sponsors/avatars/sponsor_x10.jpg": {
+        "release": "sponsors",
+        "sha256": "f599558d696151c9a72d447e0605da96fc9e2be551c8309bb374ae8d7dfa4248",
+        "size": 24712
+      },
       "sponsors/sponsors.json": {
         "release": "sponsors",
-        "sha256": "29a0b87860e03a135d6d3d0b6051d4331970883bd2381db026f8ab242a56ba49",
-        "size": 6612
+        "sha256": "078b5aa3bcdcbec8359e0ce682a68d388d19d20654dc0a50d058e9f3dde0affb",
+        "size": 6927
       },
       "themes/Anastasya/bg.png": {
         "release": "themes",
@@ -389,8 +404,8 @@
         "tag": "resources-themes"
       }
     },
-    "revision": 1797133531183,
+    "revision": 1797521061332,
     "version": 2
   },
-  "signature": "ufweqSRONckdbDbLYfxGa3veEb/HOsuHVITtT9WK50k9vSGi2Q4CbUjq8TnGZMYjuVifI05MWIq+0zGUSlOFBg=="
+  "signature": "zJMjKPh2Ec9tSTz1WsRy1fQ7RtpHOCXiqaQOVhgp+3Ar2GL1nIxvKBF2RtvgehNr9B0dJnF5+wA6EB3evEaSBw=="
 }
