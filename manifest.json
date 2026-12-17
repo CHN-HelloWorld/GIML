@@ -16,8 +16,8 @@
       },
       "help/README.en.md": {
         "release": "announcements",
-        "sha256": "292a7a2cf78ebe1234db054b8f2d5e1b42a39507616267383f8dc3f9b075b3cd",
-        "size": 19588
+        "sha256": "fcd3d254bb9dac417b8b0b6a3d95c8b6cdc22ebe4c320f2e5934a057882538b3",
+        "size": 19145
       },
       "help/README.md": {
         "release": "announcements",
@@ -404,8 +404,8 @@
         "tag": "resources-themes"
       }
     },
-    "revision": 1797521061332,
+    "revision": 1797521400303,
     "version": 2
   },
-  "signature": "zJMjKPh2Ec9tSTz1WsRy1fQ7RtpHOCXiqaQOVhgp+3Ar2GL1nIxvKBF2RtvgehNr9B0dJnF5+wA6EB3evEaSBw=="
+  "signature": "OHOBUAtmB2aYlRxi0U9ER5y7Zty6Be8fxI8Xx8a6g405E4W6iZTXKIzZvWyIrJSOCx36kglkNaOXSdrTs0VWDw=="
 }
