@@ -11,8 +11,8 @@
     "files": {
       "announcements/announcements.json": {
         "release": "announcements",
-        "sha256": "d5aa9ca1091e14b223d8a2f32227b668ca65c68a34e6325b57b1090ec3440601",
-        "size": 6322
+        "sha256": "36d581db388115b06ca9ac8753f5eef6ac27338c870ad1f15e28af46624d425c",
+        "size": 8634
       },
       "help/README.en.md": {
         "release": "announcements",
@@ -404,8 +404,8 @@
         "tag": "resources-themes"
       }
     },
-    "revision": 1797522653625,
+    "revision": 1798042849494,
     "version": 2
   },
-  "signature": "V+wvpvtovNFXJhpaDgRw0n1u8UR1Hb9bfo+fnyOyyjVhBEYjdO8zdlz+TirlZOqhcyn7DHq75Ln+xcvBU51wBw=="
+  "signature": "JldJoZ+l0ipj6/fsIByfYn7RpjpaFjI+Y6xiiO6MVQT/CsAkSbQavlZKVmI10xEhrJmncFoeoUWn+ToVZSHFBQ=="
 }
