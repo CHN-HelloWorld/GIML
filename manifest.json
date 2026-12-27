@@ -179,6 +179,11 @@
         "sha256": "e0ff309846f1ae124ed0ac212583be7a47bd9e1c02c02d38efa9b50d75d200f4",
         "size": 134075
       },
+      "sponsors/avatars/sponsor_32.jpg": {
+        "release": "sponsors",
+        "sha256": "ccd8dcee69d263afe8d983094b480bfb7cb1f1a07debc815f2e33400fc3f8bf7",
+        "size": 76265
+      },
       "sponsors/avatars/sponsor_x01.jpg": {
         "release": "sponsors",
         "sha256": "eefd82a88990b438c84cc4a297dddd39e368fd53b3313abef8a960fcbd54db67",
@@ -231,8 +236,8 @@
       },
       "sponsors/sponsors.json": {
         "release": "sponsors",
-        "sha256": "cf00041e360a26025f804ca3ccb5ed21721ff291a7f2f9b2a06e7a39ef01a34b",
-        "size": 6927
+        "sha256": "b789e4a2fced3c5e0dd77cd3a69b23ca3d44379b1fe0f6c60d0431485729d817",
+        "size": 7037
       },
       "themes/Anastasya/bg.png": {
         "release": "themes",
@@ -404,8 +409,8 @@
         "tag": "resources-themes"
       }
     },
-    "revision": 1798042849494,
+    "revision": 1798382942550,
     "version": 2
   },
-  "signature": "JldJoZ+l0ipj6/fsIByfYn7RpjpaFjI+Y6xiiO6MVQT/CsAkSbQavlZKVmI10xEhrJmncFoeoUWn+ToVZSHFBQ=="
+  "signature": "o5kL6rU3FvWTnXsnEWNxvxcuQbMxXKIPaKH86eggVinzlryvknhLnynRUKjbIN1LHKqeITet6nDbqp+qLeAqBg=="
 }
